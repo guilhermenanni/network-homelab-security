@@ -2,19 +2,7 @@
 
 ## Topologia Lógica
 
-```mermaid
-graph LR
-    A[Android + Termux]
-    W[Windows 10]
-    R[TP-Link AC20]
-    S[Cisco Catalyst 2950]
-    L[Linux Desktop + Wireshark]
-
-    A --- R
-    R --- S
-    W --- S
-    L --- S
-```
+<img src="images/topology.png" width="600"/>
 
 
 ## Descrição da Infraestrutura
