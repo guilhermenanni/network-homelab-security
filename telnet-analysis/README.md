@@ -1,4 +1,3 @@
-````markdown
 # Laboratório de Análise de Tráfego Telnet
 
 ## Topologia Lógica
@@ -15,9 +14,8 @@ graph LR
     R --- S
     W --- S
     L --- S
-````
+```
 
----
 
 ## Descrição da Infraestrutura
 
