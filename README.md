@@ -6,8 +6,6 @@ O objetivo deste projeto é aprofundar o entendimento prático de redes e segura
 
 ---
 
-## Ambiente
-
 ### Equipamentos
 
 - Cisco Catalyst 2950 (Layer 2 Switch)
